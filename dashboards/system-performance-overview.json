@@ -1,0 +1,1 @@
+﻿Get-Clipboard | Set-Content dashboards\system-performance-overview.json -Encoding utf8
