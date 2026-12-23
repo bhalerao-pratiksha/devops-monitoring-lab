@@ -62,3 +62,7 @@ Version 1.1 was released by rebuilding with a new tag and replacing the containe
 ## What I learned
 
 Containers vs VMs, images and layers, Docker Compose networking and volumes, the Prometheus pull model, metric types (counter, gauge), PromQL with rate(), Grafana panels, thresholds, variables, alert rules and dashboards as code.
+
+## Website monitoring (blackbox exporter)
+
+The blackbox exporter checks the nginx site (docker-practice) from the outside with HTTP probes. Grafana shows an UP/DOWN status panel (probe_success with value mappings) and response time (probe_duration_seconds). The "Website Down" alert fires when probe_success is below 1 for 30 seconds. Tested by stopping the container: Pending at 20:14:20, Firing at 20:14:50, resolved at 20:22:00.

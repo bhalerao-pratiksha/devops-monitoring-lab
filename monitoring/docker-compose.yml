@@ -25,6 +25,13 @@ services:
       - grafana-data:/var/lib/grafana
     restart: unless-stopped
 
+  blackbox-exporter:
+    image: prom/blackbox-exporter:latest
+    container_name: blackbox-exporter
+    ports:
+      - "9115:9115"
+    restart: unless-stopped
+
 volumes:
   prometheus-data:
   grafana-data:
