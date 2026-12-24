@@ -1,6 +1,6 @@
 ﻿# DevOps Monitoring Lab
 
-Hands-on home lab to learn monitoring and containers: Prometheus, node_exporter and Grafana running in Docker Compose, a custom Grafana dashboard and alert, and a custom Docker image built from a Dockerfile.
+Hands-on lab to learn monitoring and containers: Prometheus, node_exporter and Grafana running in Docker Compose, a custom Grafana dashboard and alert, and a custom Docker image built from a Dockerfile.
 
 ## Architecture
 
